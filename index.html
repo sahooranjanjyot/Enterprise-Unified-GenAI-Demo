@@ -19,7 +19,7 @@ button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid
 #play:hover{background:#005550}
 #play svg{width:18px;height:18px;fill:currentColor}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(322px,26vw,382px);align-items:start;gap:clamp(16px,2.2vw,38px)}
-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fff;box-shadow:0 0 0 1px var(--line),0 6px 22px #1737480a;border-radius:9px}
+video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#fff;box-shadow:0 0 0 1px var(--line),0 6px 22px #1737480a;border-radius:9px}
 #message{color:var(--muted);font-size:.93rem;margin:15px 0 0}
 #message:empty{display:none}
 h2{font-size:1.15rem;line-height:1.4;margin:0 0 9px}
@@ -37,6 +37,12 @@ h3{font-size:1rem;margin:20px 0 0}
 @media(max-height:510px) and (orientation:landscape){.stage{position:static}video{max-height:88vh;background:#101f29}}
 @media(min-width:991px){.detail{display:none}.chapter{padding:clamp(10px,.87vw,15px) 8px clamp(10px,.87vw,15px) 13px}}
 @media(min-width:991px) and (min-height:511px){.stage{position:sticky;top:16px}}
+
+video{object-fit:contain}
+@media(min-width:991px){.stage{position:sticky;top:14px}video:not(:fullscreen){max-height:calc(100vh - 134px);background:#e0eaee}}
+@media(min-width:991px) and (max-height:800px){main{padding-top:max(14px,env(safe-area-inset-top))}header{margin-bottom:12px}video:not(:fullscreen){max-height:calc(100vh - 108px)}}
+video:fullscreen{width:100%;height:100%;max-height:none;object-fit:contain;background:#0b1820;border-radius:0}
+video:-webkit-full-screen{width:100%;height:100%;max-height:none;object-fit:contain;background:#0b1820;border-radius:0}
 </style>
 </head>
 <body>
@@ -48,8 +54,8 @@ h3{font-size:1rem;margin:20px 0 0}
 </header>
 <div class="layout">
 <div class="stage">
-<video id="film" controls playsinline preload="metadata" poster="preview.jpg?v=2" aria-label="Enterprise Unified GenAI Solution, ten narrated workflows" width="1920" height="1080" src="Unified-GenAI-Walkthrough.mp4?v=2">
-<a href="Unified-GenAI-Walkthrough.mp4?v=2">Open the narrated video</a>
+<video id="film" controls playsinline preload="metadata" poster="preview.jpg?v=3" aria-label="Enterprise Unified GenAI Solution, ten narrated workflows" width="1920" height="1440" src="Unified-GenAI-Walkthrough.mp4?v=3">
+<a href="Unified-GenAI-Walkthrough.mp4?v=3">Open the narrated video</a>
 </video>
 <p id="message" role="status"></p>
 </div>
