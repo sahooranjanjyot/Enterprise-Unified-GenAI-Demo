@@ -1,8 +1,8 @@
 # Enterprise Unified GenAI Solution
 
-[Download the narrated walkthrough (MP4, 2 min 09 sec, 13.5 MB)](https://github.com/sahooranjanjyot/Enterprise-Unified-GenAI-Demo/raw/refs/heads/main/Unified-GenAI-Walkthrough.mp4)
+[Watch the narrated video in your browser (2 min 09 sec)](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/)
 
-Each chapter keeps the workflow on screen and highlights the current step. The examples use synthetic data, recorded product screens and explanatory diagrams.
+Select any chapter to start there. Each chapter keeps the workflow on screen and highlights the current step. The examples use synthetic data, recorded product screens and explanatory diagrams.
 
 | Start | Workflow | What to look for |
 | --- | --- | --- |
