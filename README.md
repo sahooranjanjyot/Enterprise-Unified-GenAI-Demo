@@ -1,14 +1,22 @@
 # Enterprise Unified GenAI Solution
 
-[Watch the narrated video in your browser (2 min 09 sec)](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/)
+[Watch the narrated walkthrough in your browser](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/) · 6 min 43 sec
 
-Select any chapter to start there. Each chapter keeps the workflow on screen and highlights the current step. The examples use synthetic data, recorded product screens and explanatory diagrams.
+The video uses synthetic cases, recorded screens and worked examples. Each chapter keeps the workflow on screen. Select a time below to open that chapter, then press play.
 
-| Start | Workflow | What to look for |
+| Start | Chapter | What you’ll see |
 | --- | --- | --- |
-| 00:00 | Customer service (CSM) | A support agent links a missing receipt to an engineering incident and keeps staff notes separate from the customer reply. |
-| 00:20 | IT service (ITSM) | Finance and HR report the same payroll outage. One team investigates while each reporter keeps a private history. |
-| 00:41 | Software testing | A reviewer checks cases generated from source code. Test Management and Test Automation handle approval and execution. Ten checks pass while the run remains open. |
-| 01:02 | Knowledge and RAG | An independent reviewer checks the test report before publication. An authorised reader can trace the answer to the report version in this offline example. |
-| 01:23 | Optimisation | Two dependent tests require four minutes. The example uses a local classical solver. Quantum-assisted execution is a future option. |
-| 01:46 | Cryptographic bill of materials (CBOM) | Reviewers identify cryptography in a sample release and flag migration candidates. Production use requires separate runtime evidence. |
+| [00:00](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-1) | Customer service | Link a case to engineering |
+| [00:20](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-2) | IT service management | Handle two reports of one outage |
+| [00:41](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-3) | Deterministic rules | Calculate priority with GenAI off |
+| [01:24](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-4) | AI governance and GDPR | Redact data and review AI drafts |
+| [02:13](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-5) | Test design | Review a test from source code |
+| [02:54](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-6) | Test Management Tool | Trace and approve imported cases |
+| [03:18](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-7) | Test Automation Tool | Run a deterministic browser check |
+| [04:00](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-8) | Knowledge and RAG | Compare search results by role |
+| [05:06](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-9) | Optimisation | Compare schedules and quantum options |
+| [06:06](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-10) | Release security | Inspect a cryptographic inventory |
+
+The testing example connects Unified to two separate products, the Test Management Tool and the Test Automation Tool. The scheduling example uses a local classical planner and explains the role of a possible quantum solver. No external quantum job was run.
+
+The player includes a full transcript.
