@@ -1,4 +1,4 @@
-# Enterprise Unified GenAI Solution
+# Enterprise AI Platform
 
 [Watch the narrated walkthrough in your browser](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/) · 6 min 43 sec
 
@@ -17,6 +17,6 @@ The video uses synthetic cases, recorded screens and worked examples. Each chapt
 | [05:06](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-9) | Optimisation | Compare schedules and quantum options |
 | [06:06](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-10) | Release security | Inspect a cryptographic inventory |
 
-The testing example connects Unified to two separate products, the Test Management Tool and the Test Automation Tool. The scheduling example uses a local classical planner and explains the role of a possible quantum solver. No external quantum job was run.
+The testing example connects Enterprise AI Platform to two separate products, the Test Management Tool and the Test Automation Tool. The scheduling example uses a local classical planner and explains the role of a possible quantum solver. No external quantum job was run.
 
 The player includes a full transcript.
