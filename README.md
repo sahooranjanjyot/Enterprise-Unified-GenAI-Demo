@@ -2,10 +2,10 @@
 
 Built by [Jyotiranjan Sahoo](https://sahooranjanjyot.github.io/portfolio/)
 
-I built four enterprise products to help teams verify that a fix solves the customer’s problem.  
-When support tickets and test results sit in separate systems, the evidence is hard to find.  
-My Enterprise AI Platform uses GenAI to summarise incidents and draft tests for human review.  
-My three testing tools help teams manage test cases, automate checks and verify fixes under load.
+I built the Enterprise AI Platform to bring GenAI to IT service management (ITSM) and customer service management (CSM).  
+Teams link customer cases to IT incidents and use GenAI to turn technical findings into clear customer updates.  
+AI governance controls access, masks sensitive data and requires human approval before sharing AI drafts.  
+The platform integrates with my independent Test Management and Test Automation tools. Performance Testing integration is partial.
 
 [Watch the narrated walkthrough in your browser](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/) · 6 min 43 sec
 
@@ -24,6 +24,6 @@ The video uses synthetic cases, recorded screens and worked examples. Each chapt
 | [05:06](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-9) | Optimisation | Compare schedules and quantum options |
 | [06:06](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/#chapter-10) | Release security | Inspect a cryptographic inventory |
 
-The testing example connects Enterprise AI Platform to two separate products, the Test Management Tool and the Test Automation Tool. The scheduling example uses a local classical planner and explains the role of a possible quantum solver. No external quantum job was run.
+The walkthrough shows two of the three independent tools I built. Chapters 6 and 7 cover Test Management and Test Automation. You can explore [Performance Testing in the portfolio](https://sahooranjanjyot.github.io/portfolio/#performance-testing). The scheduling example uses a local classical planner and explains the role of a possible quantum solver. No external quantum job was run.
 
 The player includes a full transcript.
