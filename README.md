@@ -1,5 +1,12 @@
 # Enterprise AI Platform
 
+Built by [Jyotiranjan Sahoo](https://sahooranjanjyot.github.io/portfolio/)
+
+I built four enterprise products to help teams verify that a fix solves the customer’s problem.  
+When support tickets and test results sit in separate systems, the evidence is hard to find.  
+My Enterprise AI Platform uses GenAI to summarise incidents and draft tests for human review.  
+My three testing tools help teams manage test cases, automate checks and verify fixes under load.
+
 [Watch the narrated walkthrough in your browser](https://sahooranjanjyot.github.io/Enterprise-Unified-GenAI-Demo/) · 6 min 43 sec
 
 The video uses synthetic cases, recorded screens and worked examples. Each chapter keeps the workflow on screen. Select a time below to open that chapter, then press play.

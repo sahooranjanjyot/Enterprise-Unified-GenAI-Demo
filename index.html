@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Explore ten narrated workflows covering customer and IT service, human review, privacy, software testing, Knowledge and RAG, optimisation and release security.">
-<title>Enterprise AI Platform | Video walkthrough</title>
+<meta name="author" content="Jyotiranjan Sahoo">
+<title>Enterprise AI Platform | Jyotiranjan Sahoo</title>
 <style>
 *{box-sizing:border-box}
 :root{--navy:#102f49;--light:#f2f6f8;--teal:#006961;--muted:#465e71;--line:#d3dee4}
@@ -43,6 +44,16 @@ video{object-fit:contain}
 @media(min-width:991px) and (max-height:800px){main{padding-top:max(14px,env(safe-area-inset-top))}header{margin-bottom:12px}video:not(:fullscreen){max-height:calc(100vh - 108px)}}
 video:fullscreen{width:100%;height:100%;max-height:none;object-fit:contain;background:#0b1820;border-radius:0}
 video:-webkit-full-screen{width:100%;height:100%;max-height:none;object-fit:contain;background:#0b1820;border-radius:0}
+
+.purpose{display:flex;align-items:center;justify-content:space-between;gap:24px;color:var(--muted);border-top:1px solid var(--line);padding:16px 0 20px;font-size:clamp(.92rem,1.1vw,1rem)}
+.author{display:grid;gap:4px;flex-shrink:0;font-size:.93rem;color:var(--navy);font-weight:650}
+.author a{color:var(--teal);font-size:.89rem;font-weight:550;text-underline-offset:3px}
+.author a:focus-visible{outline:3px solid #2866b0;outline-offset:3px}
+.problem{flex:1;border-left:2px solid #8bbdb7;padding-left:20px}
+.problem p{margin:0;text-wrap:pretty}
+.problem p:first-child{color:var(--navy)}
+@media(max-width:1150px){.purpose{display:block}.author{display:flex;gap:4px 18px;flex-wrap:wrap;margin-bottom:9px}.problem{border:0;padding:0}}
+@media(max-width:640px){.purpose{padding:12px 0 18px}.problem p+p{margin-top:6px}}
 </style>
 </head>
 <body>
@@ -52,6 +63,15 @@ video:-webkit-full-screen{width:100%;height:100%;max-height:none;object-fit:cont
 <h1>Enterprise AI Platform</h1></div>
 <button type="button" id="play" aria-controls="film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l16-9z"/></svg><span>Play video</span></button>
 </header>
+<section class="purpose" aria-label="Why I built these products">
+  <div class="author"><span>Built by Jyotiranjan Sahoo</span><a href="https://sahooranjanjyot.github.io/portfolio/">Explore all four products →</a></div>
+  <div class="problem">
+    <p>I built four enterprise products to help teams verify that a fix solves the customer’s problem.</p>
+    <p>When support tickets and test results sit in separate systems, the evidence is hard to find.</p>
+    <p>My Enterprise AI Platform uses GenAI to summarise incidents and draft tests for human review.</p>
+    <p>My three testing tools help teams manage test cases, automate checks and verify fixes under load.</p>
+  </div>
+</section>
 <div class="layout">
 <div class="stage">
 <video id="film" controls playsinline preload="metadata" poster="preview.jpg?v=4" aria-label="Enterprise AI Platform, ten narrated workflows" width="1920" height="1440" src="Unified-GenAI-Walkthrough.mp4?v=4">
